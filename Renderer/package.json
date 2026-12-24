@@ -15,7 +15,7 @@
     "highlight.js": "^11.10.0",
     "katex": "0.19.1",
     "markdown-it": "^14.1.0",
-    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-footnote": "^4.1.0",
     "mermaid": "^12.3.0"
   },
   "devDependencies": {
