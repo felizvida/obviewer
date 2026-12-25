@@ -3,14 +3,29 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
+    groups:
+      github-actions-routine:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
   - package-ecosystem: "swift"
     directory: "/"
     schedule:
-      interval: weekly
+      interval: monthly
+    groups:
+      swift-routine:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
   - package-ecosystem: "npm"
     directory: "/Renderer"
     schedule:
-      interval: weekly
+      interval: monthly
     # Renderer updates change the committed bundle; review, rebuild (npm run build) and rerun the publication check.
     open-pull-requests-limit: 5
+    groups:
+      npm-routine:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
